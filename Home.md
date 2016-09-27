@@ -1,16 +1,16 @@
----
+<!---
 published: true
 date: '2016-09-08 09:18 -0700'
 title: gRPC in Python for IOS-XR
 author: Karthik Kumaravel
 excerpt: gRPC in Python for IOS-XR
----
+--->
 
 ## Introduction
 The goal of this tutorial is to set up gRPC in Python to send gRPC commands to an IOS-XR box. This tutorial assumes that you have gone through the XR Toolbox Series before. If you haven't checked out the earlier parts to the XR toolbox Series, then you can do so here:
 
 >
-[XR Toolbox Series]({{ base_path }}/tags/#xr-toolbox)
+[XR Toolbox Series](https://xrdocs.github.io/application-hosting/tutorials/iosxr-vagrant-quickstart)
 
 ## Pre-requisites
 
@@ -18,7 +18,7 @@ Before we begin, let's make sure you've set up your development environment.
 If you haven't checked it out, go through the "App-Development Topology" tutorial here:
 
 >
-[XR Toolbox, Part 3: App Development Topology]({{ base_path }}/tutorials/2016-06-06-xr-toolbox-app-development-topology)
+[XR Toolbox, Part 3: App Development Topology](https://xrdocs.github.io/application-hosting/tutorials/2016-06-06-xr-toolbox-app-development-topology)
 
 Follow the instructions to get your topology up and running as shown below:
 
