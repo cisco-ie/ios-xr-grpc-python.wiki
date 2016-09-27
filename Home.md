@@ -57,7 +57,7 @@ Thats it! gRPC for Python is installed on the devbox.
 
 Now that we have gRPC for Python installed on the devbox. We need to get the bindings associated with IOS-XR. Let's use the library that has these bindings done.
 
-Clone the gRPC for Python library here: <https://github.com/skkumaravel/iosxr-ez/tree/master/grpc>
+Clone the gRPC for Python library here: <https://github.com/cisco-grpc-connection-libs/ios-xr-grpc-python>
 
 ```shell
 cd ~/
