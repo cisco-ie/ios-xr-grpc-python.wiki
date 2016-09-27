@@ -28,7 +28,7 @@ Follow the instructions to get your topology up and running as shown below:
 If you've reached the end of the above tutorial, you should be able to issue `vagrant status` in the `vagrant-xrdocs/lxc-app-topo-bootstrap` directory to see a rtr (IOS-XR) and a devbox (Ubuntu/trusty) instance running.
 
 **Ensure you have the latest version of IOS-XRv.**
-{: .notice--danger}
+
 
 ## Installing gRPC on the devbox
 First log into the devbox
@@ -51,7 +51,7 @@ sudo pip install grpcio
 ```
 
 Thats it! gRPC for Python is installed on the devbox.
-{: .notice--success}
+
 
 ## Cloning the git repo
 
@@ -74,7 +74,6 @@ ssh vagrant@11.1.1.10
 ```
 
 **Note the password would be vagrant**
-{: .notice--warning}
 
 From here, use `show run` to find check that gRPC is running and find the configured port.
 
@@ -122,7 +121,6 @@ RP/0/RP0/CPU0:ios#
 </div>
 
 We can see that gRPC is turned on, and is on port 57777.
-{: .notice--info}
 
 Let's exit out and continue getting our gRPC client working.
 
