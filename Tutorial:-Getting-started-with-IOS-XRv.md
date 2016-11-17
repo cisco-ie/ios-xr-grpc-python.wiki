@@ -1,10 +1,4 @@
-<!---
-published: true
-date: '2016-09-08 09:18 -0700'
-title: gRPC in Python for IOS-XR
-author: Karthik Kumaravel
-excerpt: gRPC in Python for IOS-XR
---->
+Check out this [Tutorial](https://xrdocs.github.io/programmability/tutorials/2016-11-03-grpc-in-python-for-ios-xr/) on @XRDOCS
 
 ## Introduction
 The goal of this tutorial is to set up gRPC in Python to send gRPC commands to an IOS-XR box. This tutorial assumes that you have gone through the XR Toolbox Series before. If you haven't checked out the earlier parts to the XR toolbox Series, then you can do so here:
