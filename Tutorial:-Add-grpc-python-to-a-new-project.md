@@ -1,8 +1,8 @@
-#Adding gRPC-Python to a new project
-###Overview
+# Adding gRPC-Python to a new project
+### Overview
 This is a small guide for adding this connection library to a new project while maintaining updates. In this guide, we are going to use the [subtree](https://help.github.com/articles/about-git-subtree-merges/) feature of git. 
 
-###Set up the new repository
+### Set up the new repository
 
 1. Open Terminal
 2. Create a new directory and navigate to it.
@@ -28,7 +28,7 @@ $ git commit -m "initial commit"
  create mode 100644 .gitignore
 ```
 
-###Adding gRPC-Python as a subtree
+### Adding gRPC-Python as a subtree
 
 1. Add a new remote URL pointing to ios-xr-grpc-python repository.
 
@@ -61,7 +61,7 @@ $ git commit -m "Subtree merged in gRPC-Python"
 [master d2c222f] Subtree merged in gRPC-Python
 ```
 
-###Synchronizing with updates and changes
+### Synchronizing with updates and changes
 
 When a subproject is added, it is not automatically kept in sync with the upstream changes. You will need to update the subproject with the following command:
   ```
